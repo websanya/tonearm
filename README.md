@@ -2,6 +2,10 @@
 
 [Project page](https://websanya.github.io/tonearm/) | [Русская версия](README.ru.md) ([страница проекта](https://websanya.github.io/tonearm/ru/))
 
+[![CI](https://github.com/websanya/tonearm/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/websanya/tonearm/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/websanya/tonearm)](https://github.com/websanya/tonearm/releases/latest)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-green)](LICENSE)
+
 Headless Apple Music HTTP/Icecast audio and REST/SSE bridge powered by official Google Chrome (`--headless=new`), Widevine CDM, and MusicKit JS v3. Written in Rust (`edition = 2024`, `unsafe_code = "forbid"`).
 
 Stream your personal Apple Music subscription to Snapcast, Home Assistant, Sonos, MPD, Chromecast, or rooted smart speakers (such as `quasar-bridge`) from a Linux x86_64 server, with zero Android `.wvd` key extraction and zero `Xvfb`.
@@ -89,6 +93,10 @@ ffplay "http://127.0.0.1:18102/live.flac?token=$TONEARM_STREAM_TOKEN"
 - [Built-in MCP server (`/mcp`)](docs/integrations/mcp.md)
 - [Yandex Station & `quasar-bridge` (`/v1/voice` & `/mcp`)](docs/integrations/quasar-bridge.md)
 - Also by websanya: [station-suite](https://websanya.github.io/station-suite/) (smart-speaker LED/telemetry + MCP), [tg-mtproto-rss](https://websanya.github.io/tg-mtproto-rss/) (passive Rust MTProto-to-RSS bridge), [all projects](https://websanya.github.io/).
+
+---
+
+[Support tonearm on Boosty](https://boosty.to/websanya)
 
 ## License
 
