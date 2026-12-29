@@ -2,6 +2,10 @@
 
 [Страница проекта](https://websanya.github.io/tonearm/ru/) | [English README](README.md) ([project page](https://websanya.github.io/tonearm/))
 
+[![CI](https://github.com/websanya/tonearm/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/websanya/tonearm/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/websanya/tonearm)](https://github.com/websanya/tonearm/releases/latest)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-green)](LICENSE)
+
 Серверный мост Apple Music в HTTP/Icecast-поток и REST/SSE API поверх официального Google Chrome (`--headless=new`), Widevine CDM и MusicKit JS v3. Написан на Rust (`edition = 2024`, `unsafe_code = "forbid"`).
 
 Позволяет воспроизводить свою подписку Apple Music на Snapcast, Home Assistant, Sonos, MPD, Chromecast и умных колонках (например через `quasar-bridge`) с Linux x86_64 сервера без Android-устройства, `.wvd`-ключей и `Xvfb`.
@@ -40,6 +44,10 @@
 - [Встроенный MCP-сервер (`/mcp`)](docs/integrations/mcp.md)
 - [Яндекс Станция и `quasar-bridge` (`/v1/voice` и `/mcp`)](docs/integrations/quasar-bridge.md)
 - Другие проекты автора: [station-suite](https://websanya.github.io/station-suite/ru/), [tg-mtproto-rss](https://websanya.github.io/tg-mtproto-rss/ru/), [все проекты](https://websanya.github.io/ru/).
+
+---
+
+[Поддержать разработку tonearm на Boosty](https://boosty.to/websanya)
 
 ## Лицензия
 
