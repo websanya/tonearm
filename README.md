@@ -92,7 +92,7 @@ ffplay "http://127.0.0.1:18102/live.flac?token=$TONEARM_STREAM_TOKEN"
 - [Snapcast, MPD, VLC, `mpv`, and ESP32](docs/integrations/snapcast-mpd.md)
 - [Built-in MCP server (`/mcp`)](docs/integrations/mcp.md)
 - [Yandex Station & `quasar-bridge` (`/v1/voice` & `/mcp`)](docs/integrations/quasar-bridge.md)
-- Also by websanya: [station-suite](https://websanya.github.io/station-suite/) (smart-speaker LED/telemetry + MCP), [tg-mtproto-rss](https://websanya.github.io/tg-mtproto-rss/) (passive Rust MTProto-to-RSS bridge), [all projects](https://websanya.github.io/).
+- Also by websanya: [station-suite](https://websanya.github.io/station-suite/) (smart-speaker LED/telemetry + MCP), [station-panel](https://websanya.github.io/station-panel/) (web control panel for rooted smart speakers), [tg-mtproto-rss](https://websanya.github.io/tg-mtproto-rss/) (passive Rust MTProto-to-RSS bridge), [all projects](https://websanya.github.io/).
 
 ---
 

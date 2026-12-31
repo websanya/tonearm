@@ -27,5 +27,7 @@
 ## Related projects
 - [station-suite](https://websanya.github.io/station-suite/): Rust hardware daemon and MCP companion server for rooted Linux smart speakers
 - [station-suite llms.txt](https://websanya.github.io/station-suite/llms.txt): Facts and scope for station-suite
+- [station-panel](https://websanya.github.io/station-panel/): Vue 3 and Legato UI web control panel for rooted Yandex Station speakers
+- [station-panel llms.txt](https://websanya.github.io/station-panel/llms.txt): Facts and scope for station-panel
 - [websanya Open Source Hub](https://websanya.github.io/): Catalog of open-source projects by Alexander Goncharov
 - [Author llms.txt](https://websanya.ru/llms.txt): Canonical author profile

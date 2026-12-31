@@ -53,13 +53,13 @@ CONTENT = {
         "md_url": f"{BASE_URL}index.md",
         "og_image": f"{BASE_URL}og-image.png",
         "og_alt": "tonearm headless Apple Music daemon with /live.mp3 and /live.flac streams, REST/SSE, MCP, and voice webhook",
-        "title": "tonearm | Headless Apple Music daemon in Rust (HTTP/MP3, REST, MCP)",
+        "title": "tonearm | Headless Apple Music daemon in Rust (HTTP MP3/FLAC, REST, MCP)",
         "description": (
             "Headless Rust daemon running official MusicKit JS v3 in Chrome via CDP with "
             "/live.mp3 and /live.flac streams, semantic REST/SSE, MCP, and voice webhook."
         ),
         "eyebrow": f"Rust · MusicKit JS v3 · MCP · v{VERSION}",
-        "h1": "Headless Apple Music daemon for HTTP/MP3, REST, MCP, and smart speakers",
+        "h1": "Headless Apple Music daemon for HTTP MP3/FLAC, Home Assistant, Snapcast, and MCP",
         "lead": (
             "tonearm is a standalone Rust daemon that runs official MusicKit JS v3 inside headless "
             "Chrome via CDP, captures the 48 kHz 16-bit stereo PulseAudio sink PCM, and serves "
@@ -200,13 +200,13 @@ CONTENT = {
         "md_url": f"{RU_URL}index.md",
         "og_image": f"{BASE_URL}og-image-ru.png",
         "og_alt": "tonearm, headless-демон Apple Music с потоками /live.mp3 и /live.flac, REST/SSE, MCP и voice-webhook на Rust",
-        "title": "tonearm | Headless-демон Apple Music на Rust (HTTP/MP3, REST, MCP)",
+        "title": "tonearm | Headless-демон Apple Music на Rust (HTTP MP3/FLAC, REST, MCP)",
         "description": (
             "Headless-демон на Rust, запускающий официальный MusicKit JS v3 в Chrome по CDP. "
             "Потоки /live.mp3 и /live.flac, REST/SSE с правкой очереди, /mcp и /v1/voice."
         ),
         "eyebrow": f"Rust · MusicKit JS v3 · MCP · v{VERSION}",
-        "h1": "Headless-демон Apple Music для HTTP/MP3, REST, MCP и умных колонок",
+        "h1": "Headless-демон Apple Music для HTTP MP3/FLAC, Home Assistant, Snapcast и MCP",
         "lead": (
             "tonearm запускает официальный MusicKit JS v3 в headless Chrome через CDP, снимает "
             "48 кГц 16-бит стерео PCM с PulseAudio sink и отдает потоки /live.mp3 и /live.flac "
@@ -673,6 +673,8 @@ def render_llms() -> str:
 ## Related projects
 - [station-suite]({RELATED_EN}): Rust hardware daemon and MCP companion server for rooted Linux smart speakers
 - [station-suite llms.txt]({RELATED_EN}llms.txt): Facts and scope for station-suite
+- [station-panel]({ORIGIN}/station-panel/): Vue 3 and Legato UI web control panel for rooted Yandex Station speakers
+- [station-panel llms.txt]({ORIGIN}/station-panel/llms.txt): Facts and scope for station-panel
 - [websanya Open Source Hub]({ORIGIN}/): Catalog of open-source projects by Alexander Goncharov
 - [Author llms.txt](https://websanya.ru/llms.txt): Canonical author profile
 """
