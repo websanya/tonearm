@@ -43,7 +43,7 @@
 - [Snapcast, MPD, VLC, `mpv` и ESP32](docs/integrations/snapcast-mpd.md)
 - [Встроенный MCP-сервер (`/mcp`)](docs/integrations/mcp.md)
 - [Яндекс Станция и `quasar-bridge` (`/v1/voice` и `/mcp`)](docs/integrations/quasar-bridge.md)
-- Другие проекты автора: [station-suite](https://websanya.github.io/station-suite/ru/), [tg-mtproto-rss](https://websanya.github.io/tg-mtproto-rss/ru/), [все проекты](https://websanya.github.io/ru/).
+- Другие проекты автора: [station-suite](https://websanya.github.io/station-suite/ru/), [station-panel](https://websanya.github.io/station-panel/ru/), [tg-mtproto-rss](https://websanya.github.io/tg-mtproto-rss/ru/), [все проекты](https://websanya.github.io/ru/).
 
 ---
 
